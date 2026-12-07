@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0412-fizz-buzz](https://github.com/nizam-0303/leetcode-practise-/tree/master/0412-fizz-buzz) |
 | [1021-remove-outermost-parentheses](https://github.com/nizam-0303/leetcode-practise-/tree/master/1021-remove-outermost-parentheses) |
 | [1544-make-the-string-great](https://github.com/nizam-0303/leetcode-practise-/tree/master/1544-make-the-string-great) |
 ## Stack
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/0070-climbing-stairs) |
+| [0412-fizz-buzz](https://github.com/nizam-0303/leetcode-practise-/tree/master/0412-fizz-buzz) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -96,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/nizam-0303/leetcode-practise-/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
