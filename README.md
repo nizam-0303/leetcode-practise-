@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nizam-0303/leetcode-practise-/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/nizam-0303/leetcode-practise-/tree/master/0066-plus-one) |
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nizam-0303/leetcode-practise-/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/nizam-0303/leetcode-practise-/tree/master/0771-jewels-and-stones) |
