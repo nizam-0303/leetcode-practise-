@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nizam-0303/leetcode-practise-/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/nizam-0303/leetcode-practise-/tree/master/0011-container-with-most-water) |
 | [0049-group-anagrams](https://github.com/nizam-0303/leetcode-practise-/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/nizam-0303/leetcode-practise-/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nizam-0303/leetcode-practise-/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/nizam-0303/leetcode-practise-/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nizam-0303/leetcode-practise-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0143-reorder-list](https://github.com/nizam-0303/leetcode-practise-/tree/master/0143-reorder-list) |
@@ -144,4 +146,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nizam-0303/leetcode-practise-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/nizam-0303/leetcode-practise-/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
