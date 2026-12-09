@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/nizam-0303/leetcode-practise-/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/nizam-0303/leetcode-practise-/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/nizam-0303/leetcode-practise-/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/nizam-0303/leetcode-practise-/tree/master/0771-jewels-and-stones) |
 | [1021-remove-outermost-parentheses](https://github.com/nizam-0303/leetcode-practise-/tree/master/1021-remove-outermost-parentheses) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/nizam-0303/leetcode-practise-/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nizam-0303/leetcode-practise-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0876-middle-of-the-linked-list](https://github.com/nizam-0303/leetcode-practise-/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
