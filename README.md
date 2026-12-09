@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nizam-0303/leetcode-practise-/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/nizam-0303/leetcode-practise-/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/nizam-0303/leetcode-practise-/tree/master/0066-plus-one) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nizam-0303/leetcode-practise-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nizam-0303/leetcode-practise-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nizam-0303/leetcode-practise-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3693-climbing-stairs-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
