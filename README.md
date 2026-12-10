@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/nizam-0303/leetcode-practise-/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/nizam-0303/leetcode-practise-/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/nizam-0303/leetcode-practise-/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/nizam-0303/leetcode-practise-/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/nizam-0303/leetcode-practise-/tree/master/0771-jewels-and-stones) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/nizam-0303/leetcode-practise-/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/nizam-0303/leetcode-practise-/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/nizam-0303/leetcode-practise-/tree/master/0771-jewels-and-stones) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
@@ -163,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/nizam-0303/leetcode-practise-/tree/master/0136-single-number) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
