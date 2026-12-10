@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1480-running-sum-of-1d-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
 | [3693-climbing-stairs-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/3693-climbing-stairs-ii) |
 ## Monotonic Stack
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/nizam-0303/leetcode-practise-/tree/master/0011-container-with-most-water) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
