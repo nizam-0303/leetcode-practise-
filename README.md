@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/nizam-0303/leetcode-practise-/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nizam-0303/leetcode-practise-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nizam-0303/leetcode-practise-/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/nizam-0303/leetcode-practise-/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/nizam-0303/leetcode-practise-/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
@@ -174,5 +176,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
