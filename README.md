@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
+| [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
@@ -170,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/nizam-0303/leetcode-practise-/tree/master/0387-first-unique-character-in-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
