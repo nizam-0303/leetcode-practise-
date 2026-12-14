@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nizam-0303/leetcode-practise-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/nizam-0303/leetcode-practise-/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/nizam-0303/leetcode-practise-/tree/master/1004-max-consecutive-ones-iii) |
 ## Greedy
 |  |
@@ -188,4 +189,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/nizam-0303/leetcode-practise-/tree/master/1004-max-consecutive-ones-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nizam-0303/leetcode-practise-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
