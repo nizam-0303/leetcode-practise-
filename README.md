@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
 | [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/nizam-0303/leetcode-practise-/tree/master/1004-max-consecutive-ones-iii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/1480-running-sum-of-1d-array) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/nizam-0303/leetcode-practise-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/nizam-0303/leetcode-practise-/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/nizam-0303/leetcode-practise-/tree/master/0349-intersection-of-two-arrays) |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -215,4 +217,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nizam-0303/leetcode-practise-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0078-subsets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0078-subsets) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
