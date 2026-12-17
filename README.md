@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/nizam-0303/leetcode-practise-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/nizam-0303/leetcode-practise-/tree/master/0143-reorder-list) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/0503-next-greater-element-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/nizam-0303/leetcode-practise-/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/nizam-0303/leetcode-practise-/tree/master/1544-make-the-string-great) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/nizam-0303/leetcode-practise-/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/nizam-0303/leetcode-practise-/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/0503-next-greater-element-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/nizam-0303/leetcode-practise-/tree/master/0503-next-greater-element-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Hash Table
 |  |
