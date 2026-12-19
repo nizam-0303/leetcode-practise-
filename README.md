@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/nizam-0303/leetcode-practise-/tree/master/1004-max-consecutive-ones-iii) |
+| [1046-last-stone-weight](https://github.com/nizam-0303/leetcode-practise-/tree/master/1046-last-stone-weight) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/nizam-0303/leetcode-practise-/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/nizam-0303/leetcode-practise-/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
