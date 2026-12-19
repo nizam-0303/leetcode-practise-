@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
 | [1004-max-consecutive-ones-iii](https://github.com/nizam-0303/leetcode-practise-/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/nizam-0303/leetcode-practise-/tree/master/1046-last-stone-weight) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/nizam-0303/leetcode-practise-/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/nizam-0303/leetcode-practise-/tree/master/0509-fibonacci-number) |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/nizam-0303/leetcode-practise-/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
 ## Dynamic Programming
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/nizam-0303/leetcode-practise-/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/nizam-0303/leetcode-practise-/tree/master/0349-intersection-of-two-arrays) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
 ## Binary Search
 |  |
 | ------- |
@@ -274,12 +277,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/nizam-0303/leetcode-practise-/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/nizam-0303/leetcode-practise-/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/nizam-0303/leetcode-practise-/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/nizam-0303/leetcode-practise-/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
@@ -336,4 +341,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/nizam-0303/leetcode-practise-/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
