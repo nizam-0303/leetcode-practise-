@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/nizam-0303/leetcode-practise-/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
+| [0997-find-the-town-judge](https://github.com/nizam-0303/leetcode-practise-/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/nizam-0303/leetcode-practise-/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/nizam-0303/leetcode-practise-/tree/master/1046-last-stone-weight) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/nizam-0303/leetcode-practise-/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/nizam-0303/leetcode-practise-/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/nizam-0303/leetcode-practise-/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/nizam-0303/leetcode-practise-/tree/master/0904-fruit-into-baskets) |
+| [0997-find-the-town-judge](https://github.com/nizam-0303/leetcode-practise-/tree/master/0997-find-the-town-judge) |
 | [1512-number-of-good-pairs](https://github.com/nizam-0303/leetcode-practise-/tree/master/1512-number-of-good-pairs) |
 ## Tree
 |  |
@@ -350,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/nizam-0303/leetcode-practise-/tree/master/0973-k-closest-points-to-origin) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/nizam-0303/leetcode-practise-/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
